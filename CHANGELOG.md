@@ -13,7 +13,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ---
 
-## [0.1.0] - 2026-10-30
+## [0.1.0] - 2026-12-24
 
 ### Added
 
@@ -53,6 +53,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - `docs/en/index.md`, `DOUBTS.md`, and `DECISIONS.md`.
 - Theory reference under `reference/`: `theory-reference.toml`, and registries
   for types, vocabulary, predicates, theorems, and dependencies.
+- Standard SE Lean workflows, release script, and development tools.
 
 ---
 
@@ -173,5 +174,5 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-interpretive-kernel/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-interpretive-kernel/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/structural-explainability/se-theory-interpretive-kernel/releases/tag/v0.1.0

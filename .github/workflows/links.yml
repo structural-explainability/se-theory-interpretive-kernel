@@ -38,6 +38,8 @@ jobs:
     steps:
       - name: 1) Checkout repository code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # WHY: Later steps do not need Git credentials.
         # WHY: Required so Lychee can inspect repository files.
 
       - name: 2) Run Lychee
