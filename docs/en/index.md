@@ -9,6 +9,7 @@ criteria on distinct carriers connected by interpretation.
 Lean source files under `SE/` are authoritative for formal definitions,
 predicates, assumptions, theorems, and proof obligations.
 
+- [Leanguish Readings](https://structural-explainability.github.io/se-theory-interpretive-kernel/leanguish/)
 - [GitHub Repository](https://github.com/structural-explainability/se-theory-interpretive-kernel)
 - [Paper](https://github.com/structural-explainability/paper-220-interpretive-kernel)
 - [Python implementation](https://github.com/structural-explainability/se-interpretive-kernel)
