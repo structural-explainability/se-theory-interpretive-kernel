@@ -1,0 +1,50 @@
+# ============================================================
+# reference/leanguish.toml
+# ============================================================
+# Introduction and starting points for the Leanguish pages.
+#
+# WHY: Say what motivates this repository and which names to read first.
+# REQ: Names MUST be full Lean names that the reference tables list.
+# OBS: Descriptions, readings, and dependencies come from their own sources.
+#      Do not repeat them here.
+# OBS: This file is optional, and so is each entry.
+
+schema = "se-leanguish"
+schema_version = "0.1.0"
+
+# === Introduction ===
+
+[overview]
+# Plain text. A blank line starts a new paragraph.
+introduction = """
+When information is interpreted or converted into another representation,
+distinctions between its original elements may be preserved, introduced, or
+lost. Two production records regarded as equivalent may, for example,
+produce different calculated costs under a particular interpretation.
+
+Interpretive Kernel theory investigates the relationships between
+equivalence criteria in the original and interpreted representations. It
+establishes which additional identifications are required for consistency,
+and identifies incompatibilities between stated criteria. It does not
+determine which criteria or interpretations are correct.
+"""
+
+# === Reading Order ===
+
+[reading]
+# A few names to read first, in order.
+start = [
+    "SE.InterpretiveKernel.Finer",
+    "SE.InterpretiveKernel.kernelRel",
+    "SE.InterpretiveKernel.Coherent",
+    "SE.InterpretiveKernel.liftRel",
+    "SE.InterpretiveKernel.adjunction",
+    "SE.InterpretiveKernel.admissible_iff_threshold_finer",
+]
+
+# Other names that deserve emphasis.
+highlight = [
+    "SE.InterpretiveKernel.liftRel_isLeast",
+    "SE.InterpretiveKernel.not_coherent_iff_witness",
+    "SE.InterpretiveKernel.demand_unique",
+]
