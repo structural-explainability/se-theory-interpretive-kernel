@@ -11,12 +11,27 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.2.0] - 2026-12-29
+
 ### Added
 
 - Leanguish pages on the documentation site, one for each Lean file,
   updated after every push.
 - Introduction and recommended starting points for the Leanguish pages,
   in `reference/leanguish.toml`.
+
+### Changed
+
+- Updated Lean to v4.37.1 in the library and `lint/`, with Batteries v4.37.0
+  in `lint/`. Batteries has no v4.37.1 tag.
+- The lint driver imports `Batteries.Linter` in place of the deprecated
+  `Batteries.Tactic.Lint`, and no longer has a `module` header, which hid
+  theorem proofs from the linters. The list of linters is unchanged. One of
+  them, `unusedHavesSuffices`, finds nothing at present, because Batteries has
+  turned its test off.
+- Updated the shared project files with `pup-up`.
 
 ---
 
@@ -181,5 +196,6 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-interpretive-kernel/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-interpretive-kernel/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/structural-explainability/se-theory-interpretive-kernel/releases/tag/v0.2.0
 [0.1.0]: https://github.com/structural-explainability/se-theory-interpretive-kernel/releases/tag/v0.1.0
